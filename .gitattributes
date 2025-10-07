@@ -1,2 +1,9 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+export default function Home() {
+  return (
+    <div style={{ textAlign: "center", marginTop: "50px" }}>
+      <h1>Hello Spark 💖</h1>
+      <p>If you see this, your Vercel setup works!</p>
+    </div>
+  );
+}
+
